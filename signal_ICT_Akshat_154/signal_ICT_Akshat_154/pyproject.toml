@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal_ict_akshat_154"
+version = "0.1.0"
+description = "A Python package for generating and manipulating signals (sine, cosine, exponential, step, impulse, ramp, and operations)."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name="Akshat Shah", email="akshatshah11111@gmail.com" }
+]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://pypi.org/project/signal_ICT_Akshat__154/"

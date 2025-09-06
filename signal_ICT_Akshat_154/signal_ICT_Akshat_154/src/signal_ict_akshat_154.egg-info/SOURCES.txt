@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/__init__.py
+src/operations.py
+src/trigonometric_signals.py
+src/unitary_signals.py
+src/signal_ict_akshat_154.egg-info/PKG-INFO
+src/signal_ict_akshat_154.egg-info/SOURCES.txt
+src/signal_ict_akshat_154.egg-info/dependency_links.txt
+src/signal_ict_akshat_154.egg-info/top_level.txt
